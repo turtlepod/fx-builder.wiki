@@ -24,17 +24,19 @@ the data will look like this:
 ```
 _fxb_rows = array(
 	{row id} => array(
-		'id'         => the time stamp when row created.
-		'index'      => row index order
-		'state'      => open/close
-		'col_num'    => number of column active (1-4)
-		'title'      => row title/label
-		'layout'     => settings: layout (e.g 1/2 -1/2)
-		'col_order'  => collapse order "l2r" (left to right) or "r2l" (right to left)
-		'col_1'      => comma separated item ids in col 1
-		'col_2'      => comma separated item ids in col 2
-		'col_3'      => comma separated item ids in col 3
-		'col_4'      => comma separated item ids in col 4
+		'id'             => the time stamp when row created.
+		'index'          => row index order
+		'state'          => open/close
+		'col_num'        => number of column active (1-4)
+		'layout'         => settings: layout (e.g 1/2 -1/2)
+		'col_order'      => collapse order "l2r" (left to right) or "r2l" (right to left)
+		'col_1'          => comma separated item ids in col 1
+		'col_2'          => comma separated item ids in col 2
+		'col_3'          => comma separated item ids in col 3
+		'col_4'          => comma separated item ids in col 4
+		'row_title'      => row title/admin label
+		'row_html_id'    => front end element html id
+		'row_html_class' => front end element html classes
 	)
 	{other row id} => ....
 )
