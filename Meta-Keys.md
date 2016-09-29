@@ -11,6 +11,9 @@ null if not active.
 #### _fxb_custom_css
 Custom CSS for the page. This CSS only loaded in singular pages
 
+#### _fxb_custom_css_disable
+If true, css is not loaded in front end. Useful to disable CSS without removing the CSS.
+
 #### _fxb_row_ids
 comma separated of row ids.
 row ids is time stamp when a row created.
