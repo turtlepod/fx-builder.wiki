@@ -21,10 +21,11 @@ the data will look like this:
 ```
 _fxb_rows = array(
 	{row id} => array(
-		'id'         => the time stamp when row created. 
+		'id'         => the time stamp when row created.
 		'index'      => row index order
 		'state'      => open/close
 		'col_num'    => number of column active (1-4)
+		'title'      => row title/label
 		'layout'     => settings: layout (e.g 1/2 -1/2)
 		'col_order'  => collapse order "l2r" (left to right) or "r2l" (right to left)
 		'col_1'      => comma separated item ids in col 1
